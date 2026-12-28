@@ -1,0 +1,6 @@
+"Fault, stage",Raw Δ Brier,Recal. Δ Brier,Raw Δ AUROC (pp),Recal. Δ AUROC (pp),Raw CI > 0,Recal. CI > 0
+"Label, training",0.025442,0.001975,-2.37,-2.37,24/24,12/24
+"Unit, deployment",0.012801,0.002459,-1.84,-1.99,14/24,11/24
+"Unit, both",0.000003,0.000008,+0.02,+0.02,2/24,3/24
+"Linkage, deployment",0.000803,0.000731,-0.85,-0.85,16/24,12/24
+"Missingness, deployment",0.000507,0.000429,-0.58,-0.58,11/24,11/24

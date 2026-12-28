@@ -1,0 +1,7 @@
+{
+  "shared_candidate_matches": 144,
+  "shared_candidate_total": 144,
+  "matched_rows": 240,
+  "max_abs_brier_delta_difference": 1.0061396160665481e-16,
+  "max_abs_auc_delta_difference": 1.8041124150158794e-15
+}

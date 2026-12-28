@@ -1,0 +1,5 @@
+Policy,Mean cost,Mean Brier gain,Mean AUROC gain pp,Better/worse/tie
+calibration only,0.000,0.000000,+0.00,0/0/72
+forced repair,3.236,0.002063,+2.45,54/15/3
+decision gate,1.931,0.001937,+2.00,39/1/32
+gate partial 60,1.931,0.001301,+1.10,38/2/32

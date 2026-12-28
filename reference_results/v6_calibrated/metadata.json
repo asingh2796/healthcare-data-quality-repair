@@ -1,0 +1,578 @@
+{
+  "dataset": {
+    "diabetes": {
+      "age": "age_mid",
+      "unit": "time_in_hospital",
+      "scale": 24.0,
+      "offset": 0.0,
+      "code": "med",
+      "link": [
+        "time_in_hospital",
+        "num_medications",
+        "number_inpatient"
+      ],
+      "missing": [
+        "time_in_hospital",
+        "num_lab_procedures",
+        "number_inpatient"
+      ],
+      "note": "Excluded V3/V4 sampled patients; one encounter per patient; readmission <30d",
+      "features": [
+        "number_inpatient",
+        "number_emergency",
+        "number_outpatient",
+        "num_medications",
+        "num_lab_procedures",
+        "num_procedures",
+        "time_in_hospital",
+        "number_diagnoses",
+        "age_mid",
+        "med",
+        "sex"
+      ],
+      "splits": [
+        {
+          "n": 8400,
+          "events": 597
+        },
+        {
+          "n": 2800,
+          "events": 199
+        },
+        {
+          "n": 2800,
+          "events": 199
+        }
+      ]
+    },
+    "support": {
+      "age": "age",
+      "unit": "temp",
+      "scale": 1.8,
+      "offset": 32.0,
+      "code": "diabetes",
+      "link": [
+        "temp",
+        "meanbp",
+        "hrt"
+      ],
+      "missing": [
+        "temp",
+        "hrt",
+        "resp"
+      ],
+      "note": "Previously explored SUPPORT2; assessment physiology, outcome in-hospital mortality",
+      "features": [
+        "age",
+        "meanbp",
+        "hrt",
+        "resp",
+        "temp",
+        "num.co",
+        "scoma",
+        "hday",
+        "diabetes",
+        "dementia",
+        "cancer"
+      ],
+      "splits": [
+        {
+          "n": 5463,
+          "events": 1416
+        },
+        {
+          "n": 1821,
+          "events": 472
+        },
+        {
+          "n": 1821,
+          "events": 472
+        }
+      ]
+    },
+    "icu": {
+      "age": "Age",
+      "unit": "Temp",
+      "scale": 1.8,
+      "offset": 32.0,
+      "code": "Gender",
+      "link": [
+        "Temp",
+        "HR",
+        "GCS"
+      ],
+      "missing": [
+        "Temp",
+        "HR",
+        "Creatinine"
+      ],
+      "note": "PhysioNet A/B/C distinct ICU stay records; 24h predictors; mortality; stays >=48h",
+      "features": [
+        "Age",
+        "Gender",
+        "icu1",
+        "icu2",
+        "icu3",
+        "icu4",
+        "HR",
+        "Temp",
+        "RespRate",
+        "GCS",
+        "Creatinine",
+        "BUN",
+        "Glucose",
+        "Na",
+        "HCO3",
+        "WBC",
+        "Platelets",
+        "NISysABP",
+        "SysABP",
+        "Urine"
+      ],
+      "splits": [
+        {
+          "n": 4000,
+          "events": 554
+        },
+        {
+          "n": 4000,
+          "events": 568
+        },
+        {
+          "n": 4000,
+          "events": 585
+        }
+      ]
+    },
+    "nhanes": {
+      "age": "RIDAGEYR",
+      "unit": "BMXWT",
+      "scale": 2.20462262,
+      "offset": 0.0,
+      "code": "diab",
+      "link": [
+        "BMXWT",
+        "SBP",
+        "DBP"
+      ],
+      "missing": [
+        "BMXWT",
+        "SBP",
+        "LBXGH"
+      ],
+      "note": "Survey examination weight; public-use 2019 linked mortality, exam follow-up may be perturbed; 60-month recorded death outcome",
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "INDFMPIR",
+        "BMXWT",
+        "BMXHT",
+        "SBP",
+        "DBP",
+        "LBXGH",
+        "LBXTC",
+        "diab",
+        "htn",
+        "chol_hist"
+      ],
+      "splits": [
+        {
+          "n": 10090,
+          "events": 708
+        },
+        {
+          "n": 5977,
+          "events": 362
+        },
+        {
+          "n": 10728,
+          "events": 687
+        }
+      ]
+    }
+  },
+  "profiles": {
+    "equal": [
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12,
+      0.12
+    ],
+    "label_dominant": [
+      0.18,
+      0.08,
+      0.08,
+      0.08,
+      0.08,
+      0.08
+    ],
+    "feature_dominant": [
+      0.04,
+      0.2,
+      0.18,
+      0.12,
+      0.12,
+      0.1
+    ]
+  },
+  "costs": {
+    "equal": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "label_link_expensive": [
+      3,
+      1,
+      2,
+      1,
+      1,
+      1
+    ],
+    "missing_link_expensive": [
+      1,
+      3,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "config": {
+    "datasets": [
+      "diabetes",
+      "support",
+      "icu",
+      "nhanes"
+    ],
+    "profiles": [
+      "equal",
+      "label_dominant",
+      "feature_dominant"
+    ],
+    "repair": [
+      1.0
+    ],
+    "reps": 2,
+    "output": "v6_calibrated"
+  },
+  "exposures": [
+    {
+      "dataset": "diabetes",
+      "profile": "equal",
+      "rep": 0,
+      "counts": [
+        1008,
+        1680,
+        1680,
+        1680,
+        1680,
+        1008
+      ]
+    },
+    {
+      "dataset": "diabetes",
+      "profile": "equal",
+      "rep": 1,
+      "counts": [
+        1008,
+        1680,
+        1679,
+        1680,
+        1680,
+        1008
+      ]
+    },
+    {
+      "dataset": "diabetes",
+      "profile": "label_dominant",
+      "rep": 0,
+      "counts": [
+        1512,
+        1120,
+        1119,
+        1120,
+        1120,
+        672
+      ]
+    },
+    {
+      "dataset": "diabetes",
+      "profile": "label_dominant",
+      "rep": 1,
+      "counts": [
+        1512,
+        1120,
+        1118,
+        1120,
+        1120,
+        672
+      ]
+    },
+    {
+      "dataset": "diabetes",
+      "profile": "feature_dominant",
+      "rep": 0,
+      "counts": [
+        336,
+        2800,
+        2520,
+        1680,
+        1680,
+        840
+      ]
+    },
+    {
+      "dataset": "diabetes",
+      "profile": "feature_dominant",
+      "rep": 1,
+      "counts": [
+        336,
+        2800,
+        2518,
+        1680,
+        1680,
+        840
+      ]
+    },
+    {
+      "dataset": "support",
+      "profile": "equal",
+      "rep": 0,
+      "counts": [
+        656,
+        1094,
+        1094,
+        1094,
+        1094,
+        656
+      ]
+    },
+    {
+      "dataset": "support",
+      "profile": "equal",
+      "rep": 1,
+      "counts": [
+        656,
+        1094,
+        1094,
+        1094,
+        1094,
+        656
+      ]
+    },
+    {
+      "dataset": "support",
+      "profile": "label_dominant",
+      "rep": 0,
+      "counts": [
+        983,
+        729,
+        729,
+        729,
+        729,
+        437
+      ]
+    },
+    {
+      "dataset": "support",
+      "profile": "label_dominant",
+      "rep": 1,
+      "counts": [
+        983,
+        729,
+        729,
+        729,
+        729,
+        437
+      ]
+    },
+    {
+      "dataset": "support",
+      "profile": "feature_dominant",
+      "rep": 0,
+      "counts": [
+        219,
+        1821,
+        1639,
+        1094,
+        1094,
+        546
+      ]
+    },
+    {
+      "dataset": "support",
+      "profile": "feature_dominant",
+      "rep": 1,
+      "counts": [
+        219,
+        1821,
+        1639,
+        1094,
+        1094,
+        546
+      ]
+    },
+    {
+      "dataset": "icu",
+      "profile": "equal",
+      "rep": 0,
+      "counts": [
+        480,
+        1440,
+        1440,
+        1440,
+        1440,
+        480
+      ]
+    },
+    {
+      "dataset": "icu",
+      "profile": "equal",
+      "rep": 1,
+      "counts": [
+        480,
+        1440,
+        1440,
+        1440,
+        1440,
+        480
+      ]
+    },
+    {
+      "dataset": "icu",
+      "profile": "label_dominant",
+      "rep": 0,
+      "counts": [
+        720,
+        960,
+        960,
+        960,
+        960,
+        320
+      ]
+    },
+    {
+      "dataset": "icu",
+      "profile": "label_dominant",
+      "rep": 1,
+      "counts": [
+        720,
+        960,
+        960,
+        960,
+        960,
+        320
+      ]
+    },
+    {
+      "dataset": "icu",
+      "profile": "feature_dominant",
+      "rep": 0,
+      "counts": [
+        160,
+        2400,
+        2160,
+        1440,
+        1440,
+        400
+      ]
+    },
+    {
+      "dataset": "icu",
+      "profile": "feature_dominant",
+      "rep": 1,
+      "counts": [
+        160,
+        2400,
+        2160,
+        1440,
+        1440,
+        400
+      ]
+    },
+    {
+      "dataset": "nhanes",
+      "profile": "equal",
+      "rep": 0,
+      "counts": [
+        1211,
+        3215,
+        3215,
+        3215,
+        3215,
+        1211
+      ]
+    },
+    {
+      "dataset": "nhanes",
+      "profile": "equal",
+      "rep": 1,
+      "counts": [
+        1211,
+        3215,
+        3215,
+        3215,
+        3215,
+        1211
+      ]
+    },
+    {
+      "dataset": "nhanes",
+      "profile": "label_dominant",
+      "rep": 0,
+      "counts": [
+        1816,
+        2143,
+        2143,
+        2143,
+        2143,
+        807
+      ]
+    },
+    {
+      "dataset": "nhanes",
+      "profile": "label_dominant",
+      "rep": 1,
+      "counts": [
+        1816,
+        2143,
+        2143,
+        2143,
+        2143,
+        807
+      ]
+    },
+    {
+      "dataset": "nhanes",
+      "profile": "feature_dominant",
+      "rep": 0,
+      "counts": [
+        404,
+        5359,
+        4823,
+        3215,
+        3215,
+        1009
+      ]
+    },
+    {
+      "dataset": "nhanes",
+      "profile": "feature_dominant",
+      "rep": 1,
+      "counts": [
+        404,
+        5359,
+        4823,
+        3215,
+        3215,
+        1009
+      ]
+    }
+  ]
+}

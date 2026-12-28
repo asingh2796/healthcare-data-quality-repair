@@ -1,0 +1,11 @@
+file,rows,columns,missing_cells,largest_absolute_numeric_difference,numeric_cells_not_matching_at_1e_8,categorical_differences
+v6_calibrated/interaction_effects.csv,2160,8,0,3.6884383757982905e-13,0,0
+v6_calibrated/portfolio_decisions.csv,3600,16,0,2.4091839634365897e-14,0,0
+v6_calibrated/rank_instability.csv,144,21,0,1.175999402025507e-13,0,0
+v6_calibrated/state_metrics.csv,6144,15,0,1.0293016439177904e-12,0,0
+v6_gate/decision_gate.csv,288,18,0,2.4499499651220447e-14,0,0
+v6_matched/key_contrast_repeat_metrics.csv,240,10,0,3.5400014083281084e-14,0,0
+v6_matched/matched_exposure.csv,180,7,0,0.0,0,0
+v6_matched/matched_scenario_metrics.csv,720,13,0,9.700573677662305e-15,0,0
+v6_natural_mismatch/source_substitution_metrics.csv,128,13,0,4.000272335602517e-15,0,0
+v6_stage/dose_stage_metrics.csv,1104,13,0,1.7199783264310042e-14,0,0

@@ -1,0 +1,5 @@
+Dataset,Input fields,Missing block,Linkage block,Unit transform,Code
+Diabetes,"number_inpatient, number_emergency, number_outpatient, num_medications, num_lab_procedures, num_procedures, time_in_hospital, number_diagnoses, age_mid, med, sex","time_in_hospital, num_lab_procedures, number_inpatient","time_in_hospital, num_medications, number_inpatient",time_in_hospital; 24.0×x+0.0,med
+SUPPORT2,"age, meanbp, hrt, resp, temp, num.co, scoma, hday, diabetes, dementia, cancer","temp, hrt, resp","temp, meanbp, hrt",temp; 1.8×x+32.0,diabetes
+PhysioNet ICU,"Age, Gender, icu1, icu2, icu3, icu4, HR, Temp, RespRate, GCS, Creatinine, BUN, Glucose, Na, HCO3, WBC, Platelets, NISysABP, SysABP, Urine","Temp, HR, Creatinine","Temp, HR, GCS",Temp; 1.8×x+32.0,Gender
+NHANES,"RIDAGEYR, RIAGENDR, INDFMPIR, BMXWT, BMXHT, SBP, DBP, LBXGH, LBXTC, diab, htn, chol_hist","BMXWT, SBP, LBXGH","BMXWT, SBP, DBP",BMXWT; 2.20462262×x+0.0,diab

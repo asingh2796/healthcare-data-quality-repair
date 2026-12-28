@@ -1,0 +1,8 @@
+Fault mechanism,Eligible stage(s),Implementation
+Label discordance,Training only,Flip recorded binary target for selected training rows (symmetric 0↔1 noise).
+Missing values,"Training, deployment or both",Set predefined three-field block to missing for selected rows.
+Block linkage error,"Training, deployment or both",Substitute a coherent three-field block from another selected record within the same age band.
+Unit mismatch,"Training, deployment or both",Apply a field-specific affine conversion to selected observed values without changing the expected unit.
+Binary coding inversion,"Training, deployment or both",Invert one observed binary-coded input (0↔1).
+Conflicting duplication,Training only,"Append selected training rows, with opposite current label and copied weight."
+Generic numeric noise (additional screen),"Training, deployment or both",Add zero-mean Gaussian perturbation with standard deviation equal to training SD of the selected numerical field.

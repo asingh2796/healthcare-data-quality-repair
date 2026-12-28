@@ -1,0 +1,41 @@
+Dataset,Model,"Fault, stage",Raw excess,Recal. excess,Recal. Δ AUC pp,CI >0,CI endpoints range
+Diabetes,LR,"Label, training",0.028800,0.000259,-0.96,0/3,-0.00022 to 0.00071
+Diabetes,LR,"Unit, deployment",0.090940,0.001119,-3.59,1/3,-0.00010 to 0.00239
+Diabetes,LR,"Unit, both",0.000171,0.000189,-0.53,2/3,-0.00001 to 0.00040
+Diabetes,LR,"Linkage, deployment",0.000861,0.000574,-1.65,1/3,-0.00016 to 0.00158
+Diabetes,LR,"Missingness, deployment",0.000418,0.000422,-1.18,1/3,-0.00050 to 0.00160
+Diabetes,HGB,"Label, training",0.028989,0.000161,-2.87,0/3,-0.00044 to 0.00082
+Diabetes,HGB,"Unit, deployment",0.000153,0.000077,-0.55,1/3,-0.00034 to 0.00041
+Diabetes,HGB,"Unit, both",-0.000100,-0.000017,+0.35,0/3,-0.00032 to 0.00028
+Diabetes,HGB,"Linkage, deployment",0.000470,0.000293,-1.81,1/3,-0.00005 to 0.00073
+Diabetes,HGB,"Missingness, deployment",0.000246,0.000192,-1.74,1/3,-0.00020 to 0.00077
+SUPPORT2,LR,"Label, training",0.014815,0.000525,-0.27,0/3,-0.00078 to 0.00171
+SUPPORT2,LR,"Unit, deployment",0.001716,0.001362,-0.66,3/3,0.00003 to 0.00289
+SUPPORT2,LR,"Unit, both",0.000131,0.000138,-0.02,1/3,-0.00007 to 0.00072
+SUPPORT2,LR,"Linkage, deployment",0.000804,0.000817,-0.37,1/3,-0.00074 to 0.00244
+SUPPORT2,LR,"Missingness, deployment",0.000292,0.000305,+0.01,0/3,-0.00049 to 0.00109
+SUPPORT2,HGB,"Label, training",0.015668,0.002001,-1.41,0/3,-0.00144 to 0.00527
+SUPPORT2,HGB,"Unit, deployment",0.000575,0.000556,-0.22,1/3,-0.00095 to 0.00186
+SUPPORT2,HGB,"Unit, both",-0.000149,-0.000218,+0.17,0/3,-0.00144 to 0.00103
+SUPPORT2,HGB,"Linkage, deployment",0.000349,0.000275,-0.21,0/3,-0.00182 to 0.00299
+SUPPORT2,HGB,"Missingness, deployment",0.000166,0.000047,-0.28,0/3,-0.00100 to 0.00128
+PhysioNet ICU,LR,"Label, training",0.022298,0.003314,-2.23,3/3,0.00074 to 0.00626
+PhysioNet ICU,LR,"Unit, deployment",0.008836,0.016398,-10.56,3/3,0.01329 to 0.01971
+PhysioNet ICU,LR,"Unit, both",0.000347,0.000365,-0.24,0/3,-0.00051 to 0.00115
+PhysioNet ICU,LR,"Linkage, deployment",0.001904,0.001816,-1.26,3/3,0.00002 to 0.00362
+PhysioNet ICU,LR,"Missingness, deployment",0.002063,0.001710,-0.87,2/3,-0.00027 to 0.00378
+PhysioNet ICU,HGB,"Label, training",0.023564,0.005268,-4.28,3/3,0.00204 to 0.00820
+PhysioNet ICU,HGB,"Unit, deployment",0.000054,0.000035,-0.02,0/3,-0.00019 to 0.00032
+PhysioNet ICU,HGB,"Unit, both",-0.000260,-0.000312,+0.09,0/3,-0.00089 to 0.00037
+PhysioNet ICU,HGB,"Linkage, deployment",0.001816,0.001876,-1.45,3/3,0.00067 to 0.00320
+PhysioNet ICU,HGB,"Missingness, deployment",0.000479,0.000370,-0.20,2/3,-0.00022 to 0.00101
+NHANES,LR,"Label, training",0.034791,0.002031,-2.04,3/3,0.00071 to 0.00346
+NHANES,LR,"Unit, deployment",0.000026,-0.000016,-0.06,0/3,-0.00013 to 0.00013
+NHANES,LR,"Unit, both",-0.000021,0.000002,+0.15,0/3,-0.00007 to 0.00007
+NHANES,LR,"Linkage, deployment",0.000088,0.000067,-0.05,1/3,-0.00003 to 0.00020
+NHANES,LR,"Missingness, deployment",0.000237,0.000195,-0.16,2/3,-0.00011 to 0.00042
+NHANES,HGB,"Label, training",0.034616,0.002238,-4.93,3/3,0.00094 to 0.00348
+NHANES,HGB,"Unit, deployment",0.000105,0.000141,-0.25,2/3,-0.00004 to 0.00030
+NHANES,HGB,"Unit, both",-0.000093,-0.000080,+0.22,0/3,-0.00025 to 0.00011
+NHANES,HGB,"Linkage, deployment",0.000128,0.000133,+0.01,2/3,-0.00004 to 0.00027
+NHANES,HGB,"Missingness, deployment",0.000156,0.000193,-0.22,3/3,0.00003 to 0.00033

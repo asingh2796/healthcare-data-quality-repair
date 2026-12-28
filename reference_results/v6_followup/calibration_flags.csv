@@ -1,0 +1,1 @@
+dataset,model,rep,fault,stage,calibration,validation_platt_intercept,validation_platt_slope,n,events,observed_rate,predicted_rate,mean_gap,brier,auc,auc_after_logit_clipping,clipped_low,clipped_high,calibration_in_large,joint_intercept,calibration_slope,calibration_fit_status,logit_sd,delta_brier,delta_auc

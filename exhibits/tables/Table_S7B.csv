@@ -1,0 +1,13 @@
+Mode,Alternative,Cells,Wins,Losses,Ties,Mean Brier gain
+raw,prevalence,72,65,7,0,0.013029
+raw,isolated impact,72,14,8,50,0.000055
+raw,conditional single,72,11,17,44,-0.000014
+raw,conditional greedy,72,9,11,52,0.000002
+raw,random maximal,72,72,0,0,0.010483
+raw,full validation,72,9,11,52,0.000002
+recalibrated,prevalence,72,53,18,1,0.001038
+recalibrated,isolated impact,72,17,22,33,-0.000088
+recalibrated,conditional single,72,36,20,16,-0.000028
+recalibrated,conditional greedy,72,19,20,33,-0.000037
+recalibrated,random maximal,72,61,11,0,0.000819
+recalibrated,full validation,72,21,18,33,-0.000004

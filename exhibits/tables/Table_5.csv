@@ -1,0 +1,5 @@
+Policy,Mean cost,Mean Brier,Mean Brier gain,Mean AUROC,Improved / worse / tie
+Recalibration only,0.000,0.093338,0.000000,0.7267,0/0/144
+Forced selected repair,3.236,0.091757,0.001580,0.7483,122/16/6
+Validation gate,1.688,0.092103,0.001234,0.7413,71/1/72
+"Gate, 60% suppression",1.688,0.092612,0.000725,0.7353,68/4/72

@@ -1,0 +1,13 @@
+Scenario,Group,Δ Brier,Δ AUC pp,Δ sens. pp,Δ spec. pp,Δ mean gap
+label older,65plus,0.001249,-0.59,-4.03,+3.89,-0.01533
+label older,all,0.000758,-0.58,-1.02,+0.23,-0.00016
+label older,under65,0.000590,-0.30,+4.28,-3.35,0.01499
+label uniform,65plus,0.000483,-0.17,+0.37,-0.27,-0.00096
+label uniform,all,0.000403,-0.27,-0.36,-0.12,-0.00023
+label uniform,under65,0.000444,-0.47,-1.50,+0.03,0.00009
+missing older,65plus,0.000303,-0.36,-0.59,+0.06,0.00020
+missing older,all,0.000161,-0.27,-0.88,+0.12,-0.00000
+missing older,under65,0.000083,-0.21,-1.48,+0.19,0.00015
+missing uniform,65plus,0.000252,-0.29,-0.32,+0.15,-0.00010
+missing uniform,all,0.000230,-0.29,-0.80,+0.10,0.00009
+missing uniform,under65,0.000262,-0.22,-1.79,+0.08,0.00028

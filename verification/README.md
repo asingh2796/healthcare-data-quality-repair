@@ -1,0 +1,3 @@
+# Computational verification
+
+The source hashes and the core scenario CSV files supplied by the author were compared against an independently executed reference computation. The resulting audit reports are included here. The fixed-model/calibration diagnostic outputs in reference_results/v6_followup were also independently reproduced on the same fixed partitions and compared (matching candidate decisions, schemas, counts and numerical results within floating-point tolerance); see verification.json in that directory. This is computational reproducibility, not independent validation on another clinical cohort. The 58 original public source files are identified by URL and SHA-256, not distributed.

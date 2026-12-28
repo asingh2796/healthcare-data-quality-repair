@@ -1,0 +1,8 @@
+Group,Cells,Improved / approved,Mean Brier gain,Cost reduction,Forced gain retained
+All,144,71/72,0.001234,47.9%,78.1%
+LR,72,32/32,0.000922,56.2%,65.6%
+HGB,72,39/40,0.001546,39.5%,88.1%
+Diabetes,36,11/11,0.000153,63.6%,46.0%
+SUPPORT2,36,14/14,0.000664,59.6%,88.4%
+PhysioNet ICU,36,23/23,0.002958,38.1%,76.1%
+NHANES,36,23/24,0.001162,34.1%,86.1%

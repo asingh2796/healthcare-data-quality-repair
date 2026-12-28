@@ -1,0 +1,57 @@
+Dataset,Model,Stage,Alternate source blocks,Δ Brier,Δ AUC pp
+NHANES,LR,deployment only,reported anthropometry,0.000150,-0.16
+NHANES,LR,consistent retrain,reported anthropometry,0.000052,-0.01
+NHANES,HGB,deployment only,reported anthropometry,-0.000069,-0.29
+NHANES,HGB,consistent retrain,reported anthropometry,-0.000132,-0.43
+NHANES,LR,deployment only,first BP reading,-0.000061,-0.02
+NHANES,LR,consistent retrain,first BP reading,-0.000085,-0.02
+NHANES,HGB,deployment only,first BP reading,-0.000136,+0.26
+NHANES,HGB,consistent retrain,first BP reading,0.000121,+0.05
+NHANES,LR,deployment only,reported anthropometry + first BP reading,0.000090,-0.19
+NHANES,LR,consistent retrain,reported anthropometry + first BP reading,-0.000034,-0.04
+NHANES,HGB,deployment only,reported anthropometry + first BP reading,-0.000181,-0.00
+NHANES,HGB,consistent retrain,reported anthropometry + first BP reading,-0.000131,-0.13
+NHANES,LR,deployment only,history only ascertainment,-0.000030,+0.00
+NHANES,LR,consistent retrain,history only ascertainment,-0.000037,+0.05
+NHANES,HGB,deployment only,history only ascertainment,-0.000000,-0.01
+NHANES,HGB,consistent retrain,history only ascertainment,0.000035,+0.08
+NHANES,LR,deployment only,reported anthropometry + history only ascertainment,0.000122,-0.16
+NHANES,LR,consistent retrain,reported anthropometry + history only ascertainment,0.000017,+0.03
+NHANES,HGB,deployment only,reported anthropometry + history only ascertainment,-0.000072,-0.30
+NHANES,HGB,consistent retrain,reported anthropometry + history only ascertainment,-0.000049,-0.18
+NHANES,LR,deployment only,first BP reading + history only ascertainment,-0.000089,-0.02
+NHANES,LR,consistent retrain,first BP reading + history only ascertainment,-0.000111,+0.02
+NHANES,HGB,deployment only,first BP reading + history only ascertainment,-0.000131,+0.23
+NHANES,HGB,consistent retrain,first BP reading + history only ascertainment,0.000083,+0.25
+NHANES,LR,deployment only,reported anthropometry + first BP reading + history only ascertainment,0.000063,-0.18
+NHANES,LR,consistent retrain,reported anthropometry + first BP reading + history only ascertainment,-0.000060,-0.01
+NHANES,HGB,deployment only,reported anthropometry + first BP reading + history only ascertainment,-0.000186,-0.02
+NHANES,HGB,consistent retrain,reported anthropometry + first BP reading + history only ascertainment,0.000013,-0.29
+PhysioNet ICU,LR,deployment only,early vitals,0.000970,-0.65
+PhysioNet ICU,LR,consistent retrain,early vitals,0.000540,-0.15
+PhysioNet ICU,HGB,deployment only,early vitals,0.000518,-0.22
+PhysioNet ICU,HGB,consistent retrain,early vitals,-0.000004,+0.11
+PhysioNet ICU,LR,deployment only,early metabolic,0.002071,-1.75
+PhysioNet ICU,LR,consistent retrain,early metabolic,-0.000097,+0.06
+PhysioNet ICU,HGB,deployment only,early metabolic,0.000159,-0.36
+PhysioNet ICU,HGB,consistent retrain,early metabolic,0.000221,-0.01
+PhysioNet ICU,LR,deployment only,early vitals + early metabolic,0.002968,-2.42
+PhysioNet ICU,LR,consistent retrain,early vitals + early metabolic,0.000380,-0.15
+PhysioNet ICU,HGB,deployment only,early vitals + early metabolic,0.000679,-0.61
+PhysioNet ICU,HGB,consistent retrain,early vitals + early metabolic,0.001358,-0.52
+PhysioNet ICU,LR,deployment only,early neuro hematology,0.003680,-1.70
+PhysioNet ICU,LR,consistent retrain,early neuro hematology,0.002514,-1.42
+PhysioNet ICU,HGB,deployment only,early neuro hematology,0.002906,-1.82
+PhysioNet ICU,HGB,consistent retrain,early neuro hematology,0.002177,-1.22
+PhysioNet ICU,LR,deployment only,early vitals + early neuro hematology,0.003795,-1.94
+PhysioNet ICU,LR,consistent retrain,early vitals + early neuro hematology,0.002700,-1.41
+PhysioNet ICU,HGB,deployment only,early vitals + early neuro hematology,0.003368,-2.00
+PhysioNet ICU,HGB,consistent retrain,early vitals + early neuro hematology,0.003251,-1.80
+PhysioNet ICU,LR,deployment only,early metabolic + early neuro hematology,0.004929,-3.08
+PhysioNet ICU,LR,consistent retrain,early metabolic + early neuro hematology,0.002542,-1.29
+PhysioNet ICU,HGB,deployment only,early metabolic + early neuro hematology,0.003159,-2.32
+PhysioNet ICU,HGB,consistent retrain,early metabolic + early neuro hematology,0.003018,-1.48
+PhysioNet ICU,LR,deployment only,early vitals + early metabolic + early neuro hematology,0.005206,-3.45
+PhysioNet ICU,LR,consistent retrain,early vitals + early metabolic + early neuro hematology,0.002714,-1.32
+PhysioNet ICU,HGB,deployment only,early vitals + early metabolic + early neuro hematology,0.003646,-2.56
+PhysioNet ICU,HGB,consistent retrain,early vitals + early metabolic + early neuro hematology,0.004350,-2.42

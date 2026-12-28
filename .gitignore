@@ -1,0 +1,22 @@
+# Local environment, caches, private/generated source data
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.env
+.env.*
+*.log
+/inputs/
+/physionet_inputs/
+/nhanes_inputs/
+/mortality_inputs/
+/physionet_features_v6.csv
+/source_manifest.json
+/v6_calibrated/
+/v6_stage/
+/v6_natural_mismatch/
+/v6_gate/
+/v6_matched/
+/v6_followup/
+/generated_exhibits/
