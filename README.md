@@ -2,7 +2,7 @@
 
 Reproducibility materials for **Prioritizing Healthcare Data Quality Repairs Beyond Probability Recalibration: A Simulation Study Across Four Public Clinical Prediction Datasets**.
 
-Author: Richi S, independent researcher.
+Author: Arushi S, independent researcher.
 
 ## Study
 
