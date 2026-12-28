@@ -3,9 +3,9 @@ message: "If you use this research software, please cite this release and the as
 type: software
 title: "Prioritizing Healthcare Data Quality Repairs Beyond Probability Recalibration: Reproducibility Materials"
 authors:
-  - given-names: Richi
+  - given-names: Arushi
     family-names: S
-version: "2.0.0"
+version: "2.0.1""
 license: MIT
 abstract: "Analysis code, aggregate outputs, and reproducibility materials for an exploratory simulation study across four public healthcare prediction datasets."
 keywords:
